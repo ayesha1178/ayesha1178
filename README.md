@@ -28,6 +28,8 @@
 |---|---|---|
 | **[Weather Forecast App](https://github.com/ayesha1178/Weather-app_project)** | Weather lookup app | React |
 | **[The Interview From Hell](https://github.com/ayesha1178/game-1)** | 3D corporate interview rage-bait simulator | React, Vite, Three.js, R3F |
+| **[System Log Anomaly Analysis](https://github.com/ayesha1178/log-anomaly-analysis)** | Rule-based login log analyzer with CSV reports | Node.js |
+| **[CodeBidz (Team Blizz)](https://github.com/ayesha1178/CodeBidz-TeamBlizz)** | Auction bidding platform with admin & bidder roles | HTML, CSS, JS, Express |
 
 
 
