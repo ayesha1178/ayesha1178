@@ -27,7 +27,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | **Weather Forecast App** | Weather lookup app | React |
-| **CodeChef ABESEC Event Platform** | Event platform, deployed on Render | React, Node.js |
+| **[The Interview From Hell](https://github.com/ayesha1178/game-1)** | 3D corporate interview rage-bait simulator | React, Vite, Three.js, R3F |
 
 
 
